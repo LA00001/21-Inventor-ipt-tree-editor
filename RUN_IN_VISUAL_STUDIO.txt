@@ -1,0 +1,13 @@
+Inventor IPT Organizer v0.4.1 RUNFIX
+
+1. Open InventorIptOrg_v0_4_1_RUNFIX.sln from this folder.
+2. Build -> Rebuild Solution.
+3. Start debugging.
+
+Expected executable after build:
+src\InventorIptOrg_v0_4_1_RUNFIX\bin\Debug\InventorIptOrg_v0_4_1_RUNFIX.exe
+
+If Visual Studio still does not start:
+- Close Visual Studio.
+- Delete .vs, bin, obj.
+- Open solution again and rebuild.
